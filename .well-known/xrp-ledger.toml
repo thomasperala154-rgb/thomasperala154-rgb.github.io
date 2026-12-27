@@ -1,3 +1,15 @@
-[[ISSUERS]] address = "rHp6zcMWCgFPy2HEYTLWyrJYCrZSRYoBXQ" name = "World Peace Coin"
-[[TOKENS]] issuer = "rHp6zcMWCgFPy2HEYTLWyrJYCrZSRYoBXQ" currency = "WPC" name = "World Peace Coin" desc = "World Peace Coin (WPC) community meme coin on the XRP Ledger." icon = "https://thomasperala154-rgb.github.io/IMG_0311.png"
-[[TOKENS.WEBLINKS]] url = "https://thomasperala154-rgb.github.io" type = "website" title = "Official Website"
+[[ISSUERS]]
+address = "rHp6zcMWCgFPy2HEYTLWyrJYCrZSRYoBXQ"
+name = "World Peace Coin"
+
+[[TOKENS]]
+issuer = "rHp6zcMWCgFPy2HEYTLWyrJYCrZSRYoBXQ"
+currency = "WPC"
+name = "World Peace Coin"
+desc = "World Peace Coin (WPC) community meme coin on the XRP Ledger."
+icon = "https://thomasperala154-rgb.github.io/IMG_0311.png"
+
+[[TOKENS.WEBLINKS]]
+url = "https://thomasperala154-rgb.github.io"
+type = "website"
+title = "Official Website"
